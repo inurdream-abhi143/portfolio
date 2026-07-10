@@ -24,3 +24,8 @@ html {
 }
 
 /* Additional custom styles can be added here */
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
