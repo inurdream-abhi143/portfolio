@@ -131,7 +131,7 @@ const ContactSection = () => {
                     Phone
                   </p>
                   <p className="font-semibold text-slate-900 dark:text-white group-hover:text-purple-600 dark:group-hover:text-purple-400 transition-colors duration-300">
-                    +91 98765 43210
+                    +91 78310-42530
                   </p>
                 </div>
               </motion.div>
